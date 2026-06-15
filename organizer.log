@@ -1,0 +1,12 @@
+2026-06-15 12:10:42,712 - INFO - Scanning folder: .
+2026-06-15 12:10:42,715 - INFO - Skipped '.gitignore' (unknown extension)
+2026-06-15 12:10:42,715 - INFO - Skipped 'organizer.log' (unknown extension)
+2026-06-15 12:10:42,717 - INFO - Moved 'organizer.py' -> 'Code/'
+2026-06-15 12:10:42,718 - INFO - Skipped 'README.md' (unknown extension)
+2026-06-15 12:10:42,719 - INFO - Moved 'requirements.txt' -> 'Documents/'
+2026-06-15 12:10:42,720 - INFO - --------------------------------------------------
+2026-06-15 12:10:42,721 - INFO - SUMMARY
+2026-06-15 12:10:42,721 - INFO - Files moved: 2
+2026-06-15 12:10:42,721 - INFO - Files skipped: 3
+2026-06-15 12:10:42,723 - INFO - Errors: 0
+2026-06-15 12:10:42,723 - INFO - --------------------------------------------------
